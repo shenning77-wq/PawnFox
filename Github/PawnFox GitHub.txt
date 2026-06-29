@@ -6,3 +6,9 @@ Deploy command npx wrangler deploy
 Root directory /
 Build token pawnwish build token
 Build variables None
+
+flow for every new project:
+git init (Only the first time)
+git add . (Prepare files to be saved)
+git commit -m "your description" (Take a snapshot)
+git push (Upload to GitHub)
