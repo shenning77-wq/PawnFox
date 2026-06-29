@@ -1,0 +1,8 @@
+https://github.com/shenning77-wq/PawnFox
+Build #b360b15f
+
+Build command None
+Deploy command npx wrangler deploy
+Root directory /
+Build token pawnwish build token
+Build variables None
